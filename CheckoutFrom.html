@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout Form - Bootstrap + JS Validation</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Ch.css">
+    <!-- Custom Styles for Validation Icons -->
+</head>
+<body class="bg-light">
+
+<div class=" full-container container mt-5">
+    <div class="card p-4 shadow-lg rounded-4">
+        <h3 class="text-center mb-4 fw-bold">Checkout Form</h3>
+
+        <form id="checkoutForm" novalidate>
+
+            <!-- First Name -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">First Name <span class="text-danger">*</span></label>
+                <input type="text" id="fname" class="form-control form-control-sm" placeholder="Enter your first name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Email Address <span class="text-danger">*</span></label>
+                <input type="email" id="email" class="form-control" placeholder="example@mail.com" required>
+            </div>
+
+            <!-- Country Dropdown -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Country <span class="text-danger">*</span></label>
+                <select id="country" class="form-select" required>
+                    <option value="">Choose your country...</option>
+                    <option>Bangladesh</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                </select>
+            </div>
+
+            <!-- Credit Card Number -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Credit Card Number <span class="text-danger">*</span></label>
+                <input type="number" id="card" class="form-control" placeholder="Enter 16-digit card number" required>
+            </div>
+
+            <!-- Expiry Date -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Expiry Date <span class="text-danger">*</span></label>
+                <input type="date" id="expDate" class="form-control" required>
+            </div>
+
+            <!-- Payment Method -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Payment Method <span class="text-danger">*</span></label>
+                <div class="ms-2">
+                    <div><input type="radio" name="payment" value="bkash" required> bKash</div>
+                    <div><input type="radio" name="payment" value="visa" required> VISA</div>
+                    <div><input type="radio" name="payment" value="mastercard" required> MasterCard</div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary w-100 mt-3 fw-semibold" type="submit">Submit</button>
+
+        </form>
+    </div>
+</div>
+
+<!-- JavaScript Validation -->
+
+<script src="ch.js"></script>
+
+</body>
+</html>
